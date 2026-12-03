@@ -1,12 +1,10 @@
 const CACHE_NAME = "smartshop-v1";
 const STATIC_FILES = [
-  "./",
-  "./index.html",
-  "./css/style.css",
-  "./js/app.js",
-  "./manifest.json",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png"
+    "./",
+    "./index.html",
+    "./style.css",
+    "./app.js",
+    "./manifest.json"
 ];
 
 self.addEventListener("install", (event) => {
