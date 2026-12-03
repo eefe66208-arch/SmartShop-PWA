@@ -1,4 +1,4 @@
-const CACHE_NAME = "smartshop-v1";
+const CACHE_NAME = "smartshop-v2";
 const STATIC_FILES = [
     "./",
     "./index.html",
